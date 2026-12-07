@@ -23,3 +23,5 @@ Här på GitHub delar vi öppna datatabeller från SCB och SMHI för Västra Gö
 **[Priser och ROT-kalkylator 2026](https://gotafasadvard.se/priser-rot-kalkylator/)** visar arbetsandel och 30 % skattereduktion på tak och fasad.
 
 **[A4-rondprotokoll för BRF och samfälligheter](https://gotafasadvard.se/brf-takvard-fasadvard/#rondprotokoll)** ger styrelsen ett utskriftsvänligt protokoll för vår- och höstronden.
+
+**[Öppen SCB 2025-datatabell på GitHub Pages](https://gotafasadvard.github.io/vastsvenska-tak-och-fasadrapporten-2026/)** presenterar samtliga 26 kommuner direkt i webbläsaren.
